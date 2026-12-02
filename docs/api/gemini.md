@@ -4,8 +4,8 @@
 
 路径示例：
 
-*   `/v1beta/models/gemini-2.5-pro:generateContent`
-*   `/v1beta/models/gemini-2.5-pro:streamGenerateContent?alt=sse`
+*   `/v1beta/models/gemini-4-neon:generateContent`
+*   `/v1beta/models/gemini-4-neon:streamGenerateContent?alt=sse`
 
 <div class="api-endpoint">
   <span class="api-method post">POST</span>

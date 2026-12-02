@@ -2,7 +2,7 @@
 
 根据对话历史创建模型响应。支持流式和非流式响应。
 
-兼容 OpenAI Chat Completions API。
+其他接口：[Responses](/api/responses) · [Claude 对话](/api/claude-messages) · [Gemini 文本](/api/gemini) · [Gemini 多模态](/api/gemini-media) · [文本补全](/api/completions)
 
 <div class="api-endpoint">
   <span class="api-method post">POST</span>

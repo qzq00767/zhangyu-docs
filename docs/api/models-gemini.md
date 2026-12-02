@@ -32,7 +32,7 @@ curl -X GET "https://api.zhangyuapi.com/v1beta/models" \
 {
   "models": [
     {
-      "name": "models/gemini-pro",
+      "name": "models/gemini-4-neon",
       "version": "string",
       "displayName": "string",
       "description": "string",

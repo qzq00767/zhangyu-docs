@@ -12,7 +12,7 @@
 | API Key | 在平台创建的独立 Key |
 | Model ID | 从模型广场复制的模型 ID |
 
-对话模型和嵌入模型需要分别添加，并确认对应模型支持所需端点。Dify 知识库文件由 Dify 自己存储，与平台的 Files API 支持情况无关。
+配置对话模型时，选择支持 Chat Completions 的模型 ID。
 
 ## n8n
 

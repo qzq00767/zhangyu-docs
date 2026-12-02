@@ -475,6 +475,22 @@ body {
   border-radius: 4px;
 }
 
+.setup-guide .vp-doc :is(.language-text, .language-dotenv) .lang {
+  display: none;
+}
+
+.setup-guide .vp-doc :is(.language-text, .language-dotenv) button.copy {
+  top: 6px;
+  right: 6px;
+  width: 44px;
+  height: 44px;
+  opacity: 1;
+}
+
+.setup-guide .vp-doc :is(.language-text, .language-dotenv) pre {
+  padding-right: 60px;
+}
+
 /* Tables */
 .vp-doc table {
   width: 100%;

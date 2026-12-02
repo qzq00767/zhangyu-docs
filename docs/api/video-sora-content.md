@@ -1,54 +1,18 @@
 # <span class="api-method get">GET</span> 获取视频内容
 
-获取已完成视频任务的视频文件内容。
-
-响应体为视频文件二进制内容。请先通过[视频任务查询接口](/api/video-sora-status)确认生成完成。
+[查询视频任务状态](/api/video-sora-status)返回 `completed` 后，使用同一任务 ID 和 API Key 下载视频文件。
 
 <div class="api-endpoint">
   <span class="api-method get">GET</span>
   <code>https://api.zhangyuapi.com/v1/videos/{task_id}/content</code>
 </div>
 
-## 鉴权
+## 下载示例
 
-`Authorization: Bearer YOUR_API_KEY`
-
-使用 Bearer Token 认证。
-
-## 路径参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|---|---|:---:|---|
-| `task_id` | string | 是 | 视频任务 ID |
-
-## 请求示例
+将 `YOUR_TASK_ID` 替换为[创建视频](/api/video-sora)返回的 `id`。Windows PowerShell 中请使用 `curl.exe`。
 
 ```bash
-curl -X GET "https://api.zhangyuapi.com/v1/videos/YOUR_TASK_ID/content" \
-  -H "Authorization: Bearer YOUR_API_KEY" \
-  --output video.mp4
+curl --fail --location "https://api.zhangyuapi.com/v1/videos/YOUR_TASK_ID/content" -H "Authorization: Bearer YOUR_API_KEY" --output video.mp4
 ```
 
-## 响应体
-
-| 状态码 | 内容类型 |
-|---:|---|
-| `200` | `video/mp4` |
-| `404` | `application/json` |
-
-### 成功响应
-
-HTTP `200` 返回视频文件内容，可直接写入本地文件。
-
-### 404 响应示例
-
-```json
-{
-  "error": {
-    "message": "string",
-    "type": "string",
-    "param": "string",
-    "code": "string"
-  }
-}
-```
+成功时，响应体为视频文件的二进制内容。上例将文件保存为当前目录下的 `video.mp4`。如返回 HTTP `404`，请核对任务 ID，并使用提交任务时的 API Key 重新查询状态。

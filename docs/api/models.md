@@ -1,6 +1,6 @@
 # <span class="api-method get">GET</span> 模型列表（OpenAI 格式）
 
-获取当前可用的模型列表。
+获取当前密钥可用的模型。使用 Gemini 客户端时，也可查看 [Gemini 格式](/api/models-gemini)。
 
 根据请求头自动识别返回格式：
 
@@ -54,7 +54,7 @@ curl -X GET "https://api.zhangyuapi.com/v1/models" \
   "object": "list",
   "data": [
     {
-      "id": "gpt-4",
+      "id": "gpt-6-sol",
       "object": "model",
       "created": 0,
       "owned_by": "openai"

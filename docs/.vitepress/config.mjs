@@ -6,141 +6,29 @@ const sidebar = {
       text: '快速开始',
       collapsed: false,
       items: [
-        { text: '产品简介', link: '/' },
-        { text: '快速上手', link: '/guide/quickstart' },
+        { text: '快速配置', link: '/guide/quickstart' },
         { text: 'API 地址与密钥', link: '/guide/base-url' },
-        { text: '从 OpenAI 迁移', link: '/guide/migration' },
-        { text: '生产接入建议', link: '/guide/best-practices' },
       ],
     },
     {
       text: 'AI 模型接口',
+      link: '/api/',
       collapsed: false,
       items: [
-        { text: 'API 参考', link: '/api/' },
-        {
-          text: '音频（Audio）',
-          collapsed: true,
-          items: [
-            { text: 'Gemini 音频接口 POST', link: '/api/audio-gemini' },
-            { text: '文本转语音 POST', link: '/api/audio-tts' },
-            { text: '音频转录 POST', link: '/api/audio-transcribe' },
-            { text: '音频翻译 POST', link: '/api/audio-translation' },
-          ],
-        },
-        {
-          text: '聊天（Chat）',
-          collapsed: true,
-          items: [
-            { text: 'Claude 对话 POST', link: '/api/claude-messages' },
-            { text: 'Gemini 多模态识别 POST', link: '/api/gemini-media' },
-            { text: 'Gemini 文本生成 POST', link: '/api/gemini' },
-            { text: 'Chat Completions POST', link: '/api/chat' },
-            { text: 'Responses POST', link: '/api/responses' },
-          ],
-        },
-        {
-          text: '补全（Completions）',
-          collapsed: true,
-          items: [{ text: '文本补全 POST', link: '/api/completions' }],
-        },
-        {
-          text: '嵌入（Embeddings）',
-          collapsed: true,
-          items: [
-            { text: '创建文本嵌入 POST', link: '/api/embeddings' },
-            { text: '按模型路径创建嵌入 POST', link: '/api/embeddings-gemini' },
-          ],
-        },
-        {
-          text: '图像（Images）',
-          collapsed: true,
-          items: [
-            { text: '生成图像 POST', link: '/api/images' },
-            { text: '异步生成图像', link: '/api/images-async' },
-            { text: '编辑图像 POST', link: '/api/images-edit' },
-            { text: '图像生成（Gemini）POST', link: '/api/images-gemini' },
-            { text: '图像生成（Chat）POST', link: '/api/images-gemini-chat' },
-            { text: '生成图像 POST', link: '/api/images-qwen' },
-            { text: '编辑图像 POST', link: '/api/images-qwen-edit' },
-          ],
-        },
-        {
-          text: '模型（Models）',
-          collapsed: true,
-          items: [
-            { text: 'OpenAI 格式 GET', link: '/api/models' },
-            { text: 'Gemini 格式 GET', link: '/api/models-gemini' },
-          ],
-        },
-        {
-          text: '审查（Moderations）',
-          collapsed: true,
-          items: [{ text: '内容审核 POST', link: '/api/moderations' }],
-        },
-        {
-          text: '实时语音（Realtime）',
-          collapsed: true,
-          items: [{ text: '实时语音 GET', link: '/api/realtime' }],
-        },
-        {
-          text: '重排序（Rerank）',
-          collapsed: true,
-          items: [{ text: '文档重排序 POST', link: '/api/rerank' }],
-        },
-        {
-      text: '暂未开放',
-          collapsed: true,
-          items: [
-            {
-              text: 'Files',
-              collapsed: true,
-              items: [
-                { text: '列出文件 GET', link: '/api/files' },
-                { text: '上传文件 POST', link: '/api/files-create' },
-                { text: '获取文件信息 GET', link: '/api/files-retrieve' },
-                { text: '获取文件内容 GET', link: '/api/files-download' },
-                { text: '删除文件 DELETE', link: '/api/files-delete' },
-              ],
-            },
-            {
-              text: 'Fine-tuning',
-              collapsed: true,
-              items: [
-                { text: '列出微调任务 GET', link: '/api/fine-tuning' },
-                { text: '创建微调任务 POST', link: '/api/fine-tuning-create' },
-                { text: '获取任务详情 GET', link: '/api/fine-tuning-retrieve' },
-                { text: '获取任务事件 GET', link: '/api/fine-tuning-events' },
-                { text: '取消微调任务 POST', link: '/api/fine-tuning-cancel' },
-              ],
-            },
-          ],
-        },
-        {
-          text: '视频（Videos）',
-          collapsed: true,
-          items: [
-            { text: '异步生成视频', link: '/api/videos-async' },
-            { text: '创建视频生成任务 POST', link: '/api/video' },
-            { text: '获取任务状态 GET', link: '/api/video-status' },
-            { text: '即梦视频生成 POST', link: '/api/video-jimeng' },
-            { text: 'Kling 文生视频 POST', link: '/api/video-kling-text' },
-            { text: 'Kling 文生视频状态 GET', link: '/api/video-kling-text-status' },
-            { text: 'Kling 图生视频 POST', link: '/api/video-kling-image' },
-            { text: 'Kling 图生视频状态 GET', link: '/api/video-kling-image-status' },
-            { text: '创建视频 POST', link: '/api/video-sora' },
-            { text: '获取视频任务状态 GET', link: '/api/video-sora-status' },
-            { text: '获取视频内容 GET', link: '/api/video-sora-content' },
-          ],
-        },
+        { text: '对话与文本', link: '/api/chat' },
+        { text: '图像生成与编辑', link: '/api/images' },
+        { text: '视频生成与处理', link: '/api/video-sora' },
+        { text: '模型列表', link: '/api/models' },
       ],
     },
     {
-      text: 'SDK 配置',
+      text: '开发者指南',
       collapsed: true,
       items: [
-        { text: 'Python', link: '/sdk/python' },
-        { text: 'Node.js', link: '/sdk/nodejs' },
+        { text: 'Python SDK', link: '/sdk/python' },
+        { text: 'Node.js SDK', link: '/sdk/nodejs' },
+        { text: '从 OpenAI 迁移', link: '/guide/migration' },
+        { text: '生产环境配置', link: '/guide/best-practices' },
       ],
     },
     {
@@ -228,7 +116,7 @@ export default defineConfig({
     logoLink: 'https://zhangyuapi.com',
     nav: [
       { text: '文档首页', link: '/' },
-      { text: '快速上手', link: '/guide/quickstart' },
+      { text: '快速配置', link: '/guide/quickstart' },
       { text: 'API 参考', link: '/api/' },
       { text: '应用配置', link: '/guide/apps/' },
       { text: '帮助', link: '/help' },
@@ -296,6 +184,7 @@ export default defineConfig({
   },
 
   markdown: {
+    codeCopyButtonTitle: '复制',
     theme: {
       light: 'github-light',
       dark: 'github-dark',

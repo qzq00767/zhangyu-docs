@@ -48,7 +48,7 @@ curl -X POST "https://api.zhangyuapi.com/v1/messages" \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "claude-3-opus-20240229",
+    "model": "claude-opus-5-5",
     "messages": [
       {
         "role": "user",
